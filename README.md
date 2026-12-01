@@ -9,7 +9,7 @@
 <h2>About Me</h2>
 
 <ul>
-  <li>🚀 Junior Developer focused on backend systems</li>
+  <li>Junior Developer focused on backend systems</li>
   <li>🌱 Learning <strong>Node.js</strong>, <strong>Express</strong>, and <strong>Laravel</strong></li>
   <li>💻 Building scalable REST APIs & web applications</li>
   <li>🧠 Love clean code & performance optimization</li>
